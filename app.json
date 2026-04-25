@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "EPIC",
-    "slug": "EPIC",
+    "name": "ClickSmart",
+    "slug": "clicksmart-scam-awareness",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -24,7 +24,16 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
+      "bundler": "metro",
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "2ab2b54e-fa14-4c01-9ed1-f12150cb59ec"
+      }
     }
   }
 }
